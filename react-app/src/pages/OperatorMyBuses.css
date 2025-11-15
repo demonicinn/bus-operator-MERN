@@ -1,0 +1,276 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f9fafb;
+  margin: 0;
+  padding: 0;
+  color: #111827;
+}
+
+.dashboard {
+  padding: 20px 40px;
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 10px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.welcome-text {
+  color: #2563eb;
+  font-size: 14px;
+}
+
+.logout-btn {
+  background: #f3f4f6;
+  color: #000;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.logout-btn:hover {
+  background: #e5e7eb;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin: 25px 0;
+}
+
+.tabs button {
+  background: #f3f4f6;
+  border: none;
+  padding: 10px 40px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.tabs .active-tab {
+  background: white;
+  border: 1px solid #d1d5db;
+}
+
+/* Main container */
+.buses-container {
+  max-width: 900px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 25px;
+  margin: 0 auto;
+}
+
+.buses-container h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Bus cards */
+.bus-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.bus-card {
+  background: #f3f4f6;
+  /* height: 60px; */
+  border-radius: 6px;
+}
+
+
+
+
+
+
+/* Container */
+.drivers-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.drivers-title {
+  margin-bottom: 10px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-add {
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  background: #2563eb;
+  color: #fff;
+}
+
+.btn-edit {
+  background: #10b981;
+  color: #fff;
+  padding: 5px 10px;
+  margin-right: 5px;
+}
+
+.btn-delete {
+  background: #ef4444;
+  color: #fff;
+  padding: 5px 10px;
+}
+
+.btn-save {
+  background: #2563eb;
+  color: #fff;
+  padding: 8px 12px;
+}
+
+.btn-cancel {
+  background: #6b7280;
+  color: #fff;
+  padding: 8px 12px;
+  margin-left: 8px;
+}
+
+/* Table */
+.drivers-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.drivers-table thead {
+  background: #f3f4f6;
+}
+
+.drivers-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.drivers-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.drivers-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 16px;
+  color: #6b7280;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 350px;
+  max-width: 90%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.modal-title {
+  margin-bottom: 12px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .drivers-table {
+    font-size: 12px;
+  }
+
+  .drivers-table th,
+  .drivers-table td {
+    padding: 8px;
+  }
+
+  .modal {
+    width: 300px;
+  }
+}

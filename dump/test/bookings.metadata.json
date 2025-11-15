@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"bookingReference":{"$numberInt":"1"}},"name":"bookingReference_1","background":true,"unique":true}],"uuid":"d13a7012af9d48bc8608969a1970cb6e","collectionName":"bookings","type":"collection"}

@@ -1,0 +1,130 @@
+/* Edit Modal Specific Styles */
+.edit-modal {
+  max-width: 800px;
+  width: 95%;
+}
+
+/* Trip Summary (Read-only) */
+.trip-summary {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid #e9ecef;
+  margin-bottom: 24px;
+}
+
+.route-display {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+}
+
+.route-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.time-text {
+  font-size: 14px;
+  color: #666;
+}
+
+.bus-text {
+  font-size: 14px;
+  color: #0056ff;
+  font-weight: 500;
+}
+
+/* Form Styles */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+  min-height: 40px;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #0056ff;
+  box-shadow: 0 0 0 2px rgba(0, 86, 255, 0.1);
+}
+
+.form-group input[required]:invalid {
+  border-color: #dc3545;
+}
+
+.form-group input[required]:valid {
+  border-color: #28a745;
+}
+
+/* Responsive Design for Edit Modal */
+@media (max-width: 1024px) {
+  .edit-modal {
+    max-width: 750px;
+    width: 90%;
+  }
+  
+  .form-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .edit-modal {
+    width: 95%;
+  }
+  
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .route-display {
+    text-align: left;
+  }
+  
+  .trip-summary {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .edit-modal {
+    width: 95%;
+  }
+  
+  .trip-summary {
+    padding: 12px;
+  }
+  
+  .form-group input,
+  .form-group select {
+    padding: 10px 12px;
+  }
+}
